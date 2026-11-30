@@ -1,0 +1,16 @@
+venv/ 
+__pycache__/ 
+metrics.txt 
+conf_matrix.png
+
+# Environnement virtuel
+.venv/
+venv/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Fichiers système
+.DS_Store
+Thumbs.db
